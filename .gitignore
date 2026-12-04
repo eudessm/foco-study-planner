@@ -1,0 +1,24 @@
+# Build output
+/build/
+/target/
+
+# Local study data (may contain personal notes)
+/data/
+/data-demo/
+*.csv.tmp-*
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
